@@ -1,0 +1,6 @@
+.env
+.env.*
+config.local.php
+*.key
+*.pem
+*.pfx

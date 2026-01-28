@@ -1,0 +1,20 @@
+
+# Begin EnforceSSL pengemosque.org
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www.)?pengemosque.org$
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L]
+</IfModule>
+# End EnforceSSL
+#
+# NOTE: Do not store secrets in version control.
+# Set these in your server environment instead.
+# Example (do NOT commit real values):
+# SetEnv STRIPE_SECRET_KEY "sk_test_..."
+# SetEnv STRIPE_WEBHOOK_SECRET "whsec_..."
+# SetEnv SUPABASE_URL "https://your-project.supabase.co"
+# SetEnv SUPABASE_SERVICE_ROLE_KEY "your_service_role_key"
+# SetEnv SITE_URL "https://your-domain.com"
+# SetEnv CHARITY_NAME "Penge Mosque & Islamic Centre"
+# SetEnv EXPORT_TOKEN "your_export_token"

@@ -1,0 +1,397 @@
+<!doctype html>
+<html>
+<head>
+
+<!-- Google Analytics --> 
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-XXXXX-Y', 'auto');
+ga('send', 'pageview');
+</script> 
+<!-- End Google Analytics -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="google-site-verification" content="38IoI2mWRAR5f5KNMNTVn4aZuKfq9RfZf5HCn5NtSzs" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Penge Mosque - A prayer Hall for the Muslim community located in Penge, London, United Kingdom.">
+<meta name="keywords" content="Prayer hall, Muslim, Muslim community, prayer times, penge local prayer hall, penge community, penge islamic community, where to pray in South east london, where to pray in se20, where to pray in anerley, mosque in penge, mosque near Penge East station, salat, salaat, Madrasa, Eid, Donations, congregational prayers, Allah, God, There is only one god, Jummah, fajr, zhur, asr, maghrib, isha, five times a day, prayer hall 7 days a week, pray 5 time a day, how to pray, Ramadan, Eid, Eid Mubarak, Fasting, How to fast, Zakat, ">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Welcome to the Penge Mosque Website</title>
+<!-- TemplateEndEditable -->
+<link rel="shortcut icon" type="image/jpg" href="../assets/images/mosquemain_favicon.svg"/>
+<link href="../assets/css/bootstrap-4.4.1.css" rel="stylesheet" type="text/css">
+<link href="../assets/css/style.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Oswald&display=swap" rel="stylesheet">
+
+<!--	text animation-->
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+
+<body>
+
+<!--	nav bar -->
+<section class="container-fluid p-0">
+  <nav class="navbar navbar-expand-lg mynavbar"> <a class="navbar-brand" href="../index.html"> <img src="../assets/images/pengemosqueLogo.svg" class="img-fluid pengelogo" alt="Penge Mosque Logo"></a>
+    <button class="navbar-toggler navbar-dark ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+      <ul class="navbar-nav ml-auto  text-left my-2">
+        <li class="nav-item active "> <a class="nav-link" href="../index.html">Home <span class="sr-only">(current)</span></a> </li>
+        <li class="nav-item"> <a class="nav-link" href="../prayertimes.html">Prayer Times</a> </li>
+        <li class="nav-item"> <a class="nav-link" href="../islamic-calender.html">Islamic Calender</a> </li>
+        <li class="nav-item"> <a class="nav-link" href="../madrassa.html">Madrassa</a> </li>
+        <li class="nav-item"> <a class="nav-link" href="../howtopray.html">How to pray</a></li>
+        <li class="nav-item"> <a class="nav-link" href="../live.html">Live</a> </li>
+        <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="" id="navbarDropdown1" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Donations</a>
+          <div class="dropdown-menu" aria-labelledby="navbarDropdown1"> <a class="dropdown-item" href="../donations.html">Donations &amp; Fitr</a> <a class="dropdown-item" href="../zakah.html">Zakah</a> <a class="dropdown-item" href="../collections.html">Collections</a> </div>
+        </li>
+        <li class="nav-item"> <a class="nav-link" href="../islamiclinks.html">Islamic Links</a> </li>
+        <li class="nav-item"> <a class="nav-link" href="../contact.html">Contact</a> </li>
+      </ul>
+    </div>
+  </nav>
+</section>
+
+<!-- banner --> 
+<!--
+<section class="container-fluid p-0">
+  <div class="row">
+    <div class="col banner">
+      <h2>Penge Islamic Centre is now fully open!<br>
+        Jummah salaah has resumed!</h2>
+    </div>
+  </div>
+</section>
+--> 
+<!--	section   --> 
+
+<!--	prayer times --> 
+
+<!-- TemplateBeginEditable name="prayertimes" -->
+<section class="container-fluid p-0">
+  <div class="row jammat-bg p-3">
+    <div class="col-sm-6 col-md-6 col-lg-4 m-auto">
+      <table class="table mybox-pt">
+        <thead>
+          <tr>
+            <th colspan="2" class="text-center"><h1>Jumaat Times</h1></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fajr</td>
+            <td>4.00am</td>
+          </tr>
+          <tr>
+            <td>Zohr</td>
+            <td>1.30pm</td>
+          </tr>
+          <tr>
+            <td>Asr</td>
+            <td>7.00pm</td>
+          </tr>
+          <tr>
+            <td>Maghrib</td>
+            <td>9.05pm</td>
+          </tr>
+          <tr>
+            <td>Isha</td>
+            <td>10.30pm</td>
+          </tr>
+        <th colspan="2" ></th>
+        <thead class="mt-3">
+          <tr>
+            <th scope="col">Jummah 1</th>
+            <th scope="col">1.15pm</th>
+          </tr>
+          <tr>
+            <th scope="col">Jummah 2</th>
+            <th scope="col">2.15pm</th>
+          </tr>
+          <!-- <tr>
+            <th scope="col">Jummah 3</th>
+            <th scope="col">2.30pm</th>
+          </tr> -->
+        </thead>
+        </tbody>
+        
+      </table>
+    </div>
+  </div>
+</section>
+<!-- TemplateEndEditable --> 
+
+<!--	announcements old  --> 
+
+<!--	section  --> 
+
+<!--	annoucements  --> 
+<!-- TemplateBeginEditable name="announcement-section" -->
+<main class="container-fluid p-0">
+  <div class="row mx-sm-2 mx-md-5 mt-4">
+    <div class="col-sm-12 col-md-6 col-lg-6 mt-xs-4 mt-sm-4">
+      <h2 class="text-center">Announcements</h2>
+      <div class="announcement1 rounded"> 
+        <!--		  covid jab --> 
+        <!--		  eid    --> 
+        <!--eid movie --> 
+        <!--
+        <div class="embed-responsive embed-responsive-16by9">
+          <iframe class="embed-responsive-item" src="../images/eid2021Penge.mp4"></iframe>
+        </div>
+--> 
+        <!--left col annoucement --> 
+        <!--
+        <h3 class="text-center mt-3">Eid Mubarak</h3>
+        <p>Wishing you a very Happy Eid Mubarak! May the blessings of Allah be with you and your family forever and always! </p>
+--> 
+        <!--
+		  <p>
+		  May Allah accept all our righteous deeds.
+May Allah accept our Fasting.
+May Allah forgive us for our short comings.
+May Allah remove the difficulties of those across the globe.
+		  </p>
+--> 
+        <!--
+
+        <h3 class="text-center">Eid Al Adha  1442</h3>
+        <p>May this Ramadan be as bright as ever. Wishing you all the blessings in this holy month.</p>
+        <p>As you fast and offer prayers to Allah, may you find peace and happiness and the spirit of Ramadan stay in your heart and illuminate your soul from within. Happy Ramadan. </p>
+--> 
+        <!--
+        <h3 class="text-center" >EID INFORMATION</h3>
+
+		  <p>The moon has been sighted in Saudi Arabia! Eid Al Fitr will be celebrated on Thursday 13th May. Insha Allah. </p>
+--> 
+        <!--
+        <p>Eid will be on either <em>Wednesday 12th </em> or <em>Thursday 13th May,</em>  Inshallah.
+          Please check on Tuesday evening on our website for confirmation. </p>
+--> 
+        <!--		  eid prayers  --> 
+        <!--
+
+        <p> We will have x3 Eid Prayers at Penge Islamic Centre.</p>
+
+
+
+        <h4>EID PRAYERS</h4>
+        <ol>
+          <li>8:00am</li>
+          <li>8:30am</li>
+          <li>9:00am</li>
+        </ol>
+
+        There will also be x3 Eid Prayers at the South East London Islamic and Cultural Centre, Clevedon Road (opposite Topps Tiles). <em><a href="#cleveland"> Link Below </a></em>
+        <ol>
+          <li>8:30am</li>
+          <li>9:30am</li>
+          <li>10:30am</li>
+        </ol>
+        <p>Please come prepared with Whudu, Wear a Face mask and bring your own prayer mat.</p>
+        <il>Jazakallah khair</il>
+--> 
+        <!--		  friday prayers . -->
+        <h4 class="mt-3">Friday Prayers have resumed.</h4>
+        <p><strong> Alhumdulillah, Penge Islamic Centre is open for (x2) Friday Jummah prayers with strict guidelines.</strong></p>
+        Also, the South East London Islamic and Cultural Centre, Cleveland Road has re-opened for (x1) Jummah Salaat. <em> <a href="#cleveland">See details below.</a></em> <br>
+        <br>
+        <p>We will continue acting responsibly to reduce the risk of the virus spreading in our community by adhering to the strict distance rulings. <em>See guidelines below.</em></p>
+        <p>Penge Islamic Centre is also open for the 5 daily prayers. (15 musallees maximum)<br>
+        </p>
+        <em>Jazakallah Khair </em> 
+        <!--<br>Due to the size of the masjid, <strong> only 15 musallees</strong> maximum can attend daily prayers.-->
+        <h5 class="mt-3">Following rules will apply </h5>
+        <ul class="list-unstyled">
+          <li><img src="../assets/images/clock.svg" class="emoji" alt="">The doors will open 15 minutes before the prayer.
+            Musallees must leave as soon as the prayer finishes. Please read sunnah and nawafil at home;</li>
+          <li> <img src="../assets/images/sick-emoji.svg" class=" emoji" alt="">Anyone with any symptoms of Covid-19, or who has been in contact in the last 14 days with anyone with Covid-19, must not come to the Mosque; </li>
+          <li> <img src="../assets/images/care.svg" class="emoji" alt="">Elderly brothers (over 65 years old), young children under the age of 12 or anyone with vunerable medical conditions must not attend; in order to protect yourself and others in the congregation;</li>
+          <li> <img src="../assets/images/droplet.svg"  class="emoji" alt="">Wudhu areas and toilet facilities will remain closed, so attendees will need to come prepared from home;</li>
+          <li> <img src="../assets/images/mask-emoji.svg" class=" emoji" alt="">Anyone attending the Mosque for prayers will need to wear a mask, bring their own prayer mat and a bag for shoes; </li>
+          <li> <img src="../assets/images/books.svg" class="emoji" alt=""> There will be no Madressah, events, classes, lectures or Taleem until further notice;</li>
+          <li> <img src="../assets/images/number2.svg" class="emoji" alt=""> Current Social distancing still applies!</li>
+          <li> <img src="../assets/images/crowd.svg"  class="emoji" alt="">Maximum Capacity 50 people</li>
+          <li>For Covid advise please go to <a href="https://mcb.org.uk/resources/coronavirus/#mosques">Islamic Covid-19 Advice</a></li>
+          <li id="cleveland"> <img src="../assets/images/mosque.svg" class="emoji" alt=""> We are having Jummah Salaah at: <br>
+            <em class="font-weight-bold">The South East London Islamic and Cultural Centre, Preston House, Clevedon Road, SE20 7QE.</em> (opposite Topps Tiles, car park entrance).<br>
+            <ul class="list-unstyled mt-2">
+              <!--				<li> <strong> Prayers until further notice!</strong></li>-->
+              <li>Jummah Salaah 1.15pm (One only)</li>
+              <!--              <li>2nd Salaah 1.00pm</li>-->
+              <li>(Maximum capacity 40).<br>
+                Please come prepared with wudhu, mask and bring your own prayer mat.</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-sm-12 col-md-6 col-lg-6 announcement2 mx-auto mt-xs-4 mt-sm-4"> 
+      <!-- <img src="images/Penge-Vaccination-and-Health-Event-25-May.jpg" class="ramadan-day-img img-fluid mb-4 rounded" alt="Penge Vaccination and Health Event, 25th May 2021 ">--> 
+      <!-- right col annoucement --> 
+      <!--		poster --> 
+      <!--      <img src="../images/Funny-Eid-Mubarak.gif" class="ramadan-day-img img-fluid mb-4 rounded" alt="Eid-Al Adha Mubarak 1442/2021">--> 
+      <!--				<img src="images/eid2021Penge.mp4" class="img-fluid rounded" alt="Eid Al-Adha Prayer in the park - 2021">-->
+      <h4 class="mt-3">Montly Salaah TimeTable</h4>
+      <p>Check the monthly salaah times for the South London area online! Please refer to your local masjid timetable for the correct times for your area.</p>
+      <h4>Madrassa Information</h4>
+      <p>Madrassa holidays, timings and important announcements will be available on this website soon insha'Allah. Please re-visit this site shortly.</p>
+      <!--		5 pillars of islam -->
+      <div class="fivepillars my-4 rounded">
+        <h4 class="text-white">5 Pillars of Islam</h4>
+        <ul class=" list-unstyled">
+          <li>(1) Belief in Allah (God), the one and only God</li>
+          <li>(2) Pray 5 times a day facing the Kaaba in Mecca  (Fajr, Dhur, Asr, Maghrib, Isha)</li>
+          <li>(3) Pay Zakat (charity) 2.5% of savings</li>
+          <li>(4) Fasting (fasting sunrise to sunset) on the 9th month of the Islamic year</li>
+          <li>(5) Hajj, pilgrimage to Mecca a least once in a lifetime</li>
+        </ul>
+      </div>
+      <img src="../assets/images/eid_al_adha_2021.png" class="img-fluid mb-4 rounded" alt=" Fasting for Eid Al-Adha 2021"></div>
+  </div>
+</main>
+<!-- TemplateEndEditable --> 
+
+<!--		</section>--> 
+
+<!-- carousel --> 
+
+<!-- TemplateBeginEditable name="carasoul" -->
+<section id="carousel" class="carousel slide my-4 mx-3" data-ride="carousel" style="background-color: black">
+  <ol class="carousel-indicators">
+    <li data-target="#carousel" data-slide-to="0" class="active"></li>
+    <li data-target="#carousel" data-slide-to="1"></li>
+    <li data-target="#carousel" data-slide-to="2"></li>
+    <li data-target="#carousel" data-slide-to="3"></li>
+    <li data-target="#carousel" data-slide-to="4"></li>
+    <li data-target="#carousel" data-slide-to="5"></li>
+    <li data-target="#carousel" data-slide-to="6"></li>
+    <li data-target="#carousel" data-slide-to="7"></li>
+    <li data-target="#carousel" data-slide-to="8"></li>
+  </ol>
+  <div class="carousel-inner" role="listbox">
+    <div class="carousel-item active"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p1.jpg" alt="First slide"> 
+      <!--
+	      <div class="carousel-caption">
+	        <h5>First slide Heading</h5>
+	        <p>First slide Caption</p>
+          </div>
+--> 
+    </div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p2.jpg" alt="Second slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p3.jpg" alt="Third slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p4.jpg" alt="Fourth slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p5.jpg" alt="Fifth slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p6.jpg" alt="Sixth slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p7.jpg" alt="Seventh slide"></div>
+    <div class="carousel-item"> <img class="d-block mx-auto img-fluid" src="../assets/images/masjid-p8.jpg" alt="Eigth slide"></div>
+  </div>
+  <a class="carousel-control-prev" href="#carousel" role="button" data-slide="prev"> <span class="carousel-control-prev-icon" aria-hidden="true"></span> <span class="sr-only">Previous</span></a> <a class="carousel-control-next" href="#carousel" role="button" data-slide="next"> <span class="carousel-control-next-icon" aria-hidden="true"></span> <span class="sr-only">Next</span></a> </section>
+<!-- TemplateEndEditable --><!--	more info - prophet muhammed saw--> 
+
+<!--	section --> 
+<!-- TemplateBeginEditable name="section" -->
+<article class="container-fluid">
+  <div class="row mx-md-0 my-3">
+    <blockquote class="col-sm-12 col-md-12 col-lg-12 myquote">
+      <p> <em class="font-weight-bold">“Alhamdulillaahil-ladhee anzala ‘alaa ‘abdihil-kitaaba…”</em> <br>
+        Allah, subhaanahu wa ta’aala,
+        praises himself for revealing his mighty book to his noble messenger (sallallaahu alayhi wa sallam), which is the greatest blessing that Allah has granted the people of this earth. </p>
+      <p> Through the Qur’aan, He brings them out of darkness into light. <br>
+        <em class="font-weight-bold">“..wa lam yajallaahu ‘iwajaa. Qayyiman..”</em> <br>
+        He has made it a Book that is straight, neither distorted nor is there confusion therein. <br>
+        It clearly guides to the Straight Path, plain and manifest, giving a warning to the disbelievers and good news to the believers. </p>
+      <p> “Whoever recites <em class="font-weight-bold">Surah al-Kahf </em>on the day (or eve/night) of Jumu’ah, it will illuminate him with light (guidance) from one Friday to the next.” [Irwaa’ 626] <br>
+        “Whoever memorises ten Aayaat from the beginning of Surat al-Kahf will be protected from the Dajjaal.” [Muslim]</p>
+    </blockquote>
+  </div>
+</article>
+<!-- TemplateEndEditable --> <!-- TemplateBeginEditable name="article" -->
+<article class="container-fluid p-0">
+  <div class="row bg-dark mx-0 article-pbuh">
+    <div class="col-sm-12 col-md-12 col-lg-7 m-auto p-4 ">
+      <h4>Purpose of Life and the Prophets</h4>
+      <p> In Islam everyone is born pure without sin (and as a muslim). God has given each soul a conscience (the knowledge of what is right and wrong), and free will. </p>
+      <p>The prophet Mohammed is known to have said, <br>
+        Righteousness is composed of good behavior. And sin is what you don't want people to know, despite the fact that it eats away at your heart (Muslim, Birr 14-15) </p>
+      <p> This short transitory life is then simply a test within ourselves to recognise and praise God, and outweigh our righteous actions over our bad. Thus proving worthy on the on the Day of Judgement in front of Almighty God. To ultimately gain entry to paradise to live forever in bliss.</p>
+      <p> To reinforce this and show the clear way to worship God, prophets were sent as a guide to the right path. <br>
+        "Say: We believe in Allah (God) and that which is revealed to us, and in what was revealed to Abraham, Ishma'il, Isaac, Jacob, and the tribes, to Moses and Jesus and the other prophets from their Lord. We make no distinction between any of them, and to Allah we have surrendered ourselves." (Qur'an, 2:136)</p>
+      <p> "It is not devotion to turn your faces towards the East or the West. Rather, true devotion is believing in Allah and the Last Day, and the Angels, and the Book, and the prophets. (Quran 2:177) </p>
+      <p> In addition: "Anyone who rejects Allah and His angels and His Messengers and the Last Day has gone very far astray." (Quran 4:136)
+        
+        Mohammed (P.B.U.H), was the last of the prophets, who reaffirmed the same message, removing any distortions that may have crept in over time.</p>
+    </div>
+    <div class="col-sm-12 col-md-12 col-lg-5 p-4">
+      <h4>Present day Sources of Guidance</h4>
+      <p> As no more prophets are to come God has left two sources of guidance: </p>
+      <p> a) The holy Quran, the final testament. <br>
+        A summation of all the holy books of the past. The literal word of Allah, which Allah has promised to keep unchanged. This challenge by the Almighty is witnessed by the oldest Qurans being exactly the same as the newly printed ones 1400 years later. One billion muslims around the globe read the same one Quran.</p>
+      <p>b) The Hadiths (sayings and actions of the Prophet). <br>
+        The prophet Muhammad (P.B.U.H.) was the living interpretation of the Quran, his every action and saying was a mirror reflection of the Quran with the guidance of Allah(swt). So for muslims, and non-muslims, the study of the Quran and Hadiths is of utmost importance. Preferebly with the aid of an Islamic scholar as a guide to gain a deeper understanding.</p>
+    </div>
+  </div>
+</article>
+<!-- TemplateEndEditable --> 
+
+<!--	footer -->
+
+<footer class="container-fluid nav-bg p-0">
+  <div class="row footernav m-0 py-2 ">
+    <div class="col-sm-12 col-md-12 col-lg-3 mx-auto text-center"> <a href="../index.html"><img src="../assets/images/pengemosqueLogo.svg" class="pengelogo img-fluid" alt="Penge Mosque Logo"></a> </div>
+    <ul class="col navbar text-light list-unstyled align-content-between">
+      <li class="nav-item active"> <a class="nav-link" href="../index.html">Home</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../prayertimes.html">Prayer Times</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../islamic-calender.html">Islamic Calender</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../madrassa.html">Madrassa</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../howtopray.html">How to pray</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../live.html">Live</a> </li>
+		
+
+		
+<!--
+		      <li class="nav-item"> <a class="nav-link" href="../donations.html">Donations &amp; Fitr</a> </li>
+
+		      <li class="nav-item"> <a class="nav-link" href="../zakah.html">Zakah</a> </li>
+
+		      <li class="nav-item"> <a class="nav-link" href="../collections.html">Collections</a> </li>
+-->
+
+		
+		
+         <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Donations</a>
+           <div class="dropdown-menu"> 
+			   <a class="dropdown-item text-left" href="../donations.html">Donations &amp; Fitr</a> 
+			   <a class="dropdown-item text-left" href="../zakah.html">Zakah</a> 
+			   <a class="dropdown-item text-left" href="#">Collections</a>
+            </div>
+         </li>
+
+      <!--      <li class="nav-item"> <a class="nav-link" href="../donations.html">Donations &amp; Fitr </a></li>-->
+		
+		
+      <li class="nav-item"> <a class="nav-link" href="../islamiclinks.html">Islamic Links</a></li>
+      <li class="nav-item"> <a class="nav-link" href="../contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="text-center footercopyright"> 2015 &copy; Penge Mosque &amp; Islamic Centre</div>
+</footer>
+
+<!--	java do not touch--> 
+
+<script src="../assets/js/jquery-3.4.1.min.js"></script> 
+<script src="../assets/js/popper.min.js"></script> 
+<script src="../assets/js/bootstrap-4.4.1.js"></script>
+</body>
+</html>
