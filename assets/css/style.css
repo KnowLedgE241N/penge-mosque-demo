@@ -709,6 +709,254 @@ h2, h3, h4, h5 {
   }
 }
 
+/* zakah calculator */
+.zakah-calculator {
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(183, 167, 79, 0.25);
+  box-shadow: 0 14px 34px rgba(35, 26, 10, 0.12);
+}
+
+.zakah-calc-header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.zakah-calc-header h3 {
+  color: rgba(102, 0, 0, 1.00);
+  margin-bottom: 4px;
+}
+
+.zakah-progress {
+  position: relative;
+  height: 8px;
+  background: rgba(183, 167, 79, 0.18);
+  border-radius: 999px;
+  margin-bottom: 22px;
+}
+
+.zakah-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(120deg, var(--pm-gold), var(--pm-gold-light));
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.zakah-progress-text {
+  display: block;
+  margin-top: 10px;
+  color: #5a4a2b;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.zakah-step {
+  display: none;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(183, 167, 79, 0.2);
+  background: rgba(183, 167, 79, 0.08);
+  margin-bottom: 16px;
+}
+
+.zakah-step.is-active {
+  display: block;
+}
+
+.zakah-step h4 {
+  color: rgba(102, 0, 0, 1.00);
+  margin-bottom: 12px;
+}
+
+.zakah-step-info {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid rgba(183, 167, 79, 0.25);
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  color: #5a4a2b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.zakah-inline-value {
+  font-weight: 700;
+  color: rgba(102, 0, 0, 1.00);
+  margin-left: 6px;
+}
+
+.zakah-hint {
+  margin: -6px 0 12px;
+  color: #5a4a2b;
+  font-size: 0.9rem;
+}
+
+.zakah-hint a {
+  color: rgba(102, 0, 0, 1.00);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.zakah-hint a:hover {
+  text-decoration: underline;
+}
+
+
+.zakah-step input,
+.zakah-step select {
+  width: 100%;
+  border: 1px solid rgba(102, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 1rem;
+}
+
+.zakah-calc-mini {
+  display: none;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  border: 1px solid rgba(183, 167, 79, 0.35);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.zakah-calc-mini.is-open {
+  display: block;
+}
+
+.zakah-calc-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.zakah-calc-field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.zakah-calc-field input,
+.zakah-calc-field select {
+  width: 100%;
+  border: 1px solid rgba(102, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.zakah-calc-input {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  gap: 10px;
+}
+
+.zakah-calc-toggle {
+  border: none;
+  background: transparent;
+  color: rgba(102, 0, 0, 1.00);
+  font-weight: 600;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.zakah-calc-toggle::after {
+  content: "▾";
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+}
+
+.zakah-calc-toggle.is-open::after {
+  transform: rotate(180deg);
+}
+
+.zakah-calc-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.zakah-calc-total {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 700;
+  color: rgba(102, 0, 0, 1.00);
+}
+
+@media (max-width: 767px) {
+  .zakah-calc-row {
+    grid-template-columns: 1fr;
+  }
+  .zakah-calc-input {
+    grid-template-columns: 1fr;
+  }
+}
+
+.zakah-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.zakah-result {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  background: rgba(183, 167, 79, 0.08);
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid rgba(183, 167, 79, 0.2);
+}
+
+.zakah-result-label {
+  color: #5a4a2b;
+  margin-bottom: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.zakah-result h4 {
+  color: rgba(102, 0, 0, 1.00);
+  margin-bottom: 0;
+}
+
+.zakah-eligibility {
+  grid-column: 1 / -1;
+  font-weight: 600;
+  color: rgba(102, 0, 0, 1.00);
+}
+
+.zakah-disclaimer {
+  margin-top: 14px;
+  color: #6b5c40;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 767px) {
+  .zakah-calculator {
+    padding: 18px;
+  }
+  .zakah-calc-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
 /* collections page */
 .collections-page {
   background: #f7f3e7;

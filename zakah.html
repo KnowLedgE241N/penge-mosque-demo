@@ -132,15 +132,161 @@ ga('send', 'pageview');
     </div>
   </div>
 
-  <section class="zakah-callout">
-    <div class="zakah-callout-inner">
+  <section class="zakah-calculator">
+    <div class="zakah-calc-header">
       <img src="assets/images/icons/icons8-calculator.png" alt="" width="70" height="70">
       <div>
         <h3>Zakah Calculator</h3>
-        <p>Learn more about how to calculate your Zakat.</p>
+        <p>Enter your values below. Zakah is 2.5% of your net zakatable assets if you are above the Nisab.</p>
       </div>
-      <a class="btn btn-gold" href="https://nzf.org.uk/nisab/">Click here</a>
     </div>
+
+    <form class="zakah-form" id="zakahForm">
+      <div class="zakah-progress">
+        <div class="zakah-progress-bar" id="zakahProgress"></div>
+        <span class="zakah-progress-text" id="zakahProgressText">Step 1 of 11</span>
+      </div>
+
+      <div class="zakah-step" data-step="0">
+  <h4>Gold price per gram (GBP)</h4>
+  <div class="zakah-step-info">
+    Enter today’s gold price per gram to calculate the gold-based Nisab.
+  </div>
+  <p class="zakah-hint">
+    Check today’s price:
+    <a href="https://www.gold.co.uk/gold-price/gold-price-per-gram/" target="_blank" rel="noopener">gold.co.uk</a>
+  </p>
+  <input type="number" step="0.01" id="goldPrice" placeholder="e.g. 55.00">
+</div>
+      <div class="zakah-step" data-step="1">
+  <h4>Silver price per gram (GBP)</h4>
+  <div class="zakah-step-info">
+    Enter today’s silver price per gram to calculate the silver-based Nisab.
+  </div>
+  <p class="zakah-hint">
+    Check today’s price:
+    <a href="https://www.gold.co.uk/silver-price/silver-price-per-gram/" target="_blank" rel="noopener">gold.co.uk</a>
+  </p>
+  <input type="number" step="0.01" id="silverPrice" placeholder="e.g. 0.58">
+</div>
+<div class="zakah-step" data-step="2">
+  <h4>Nisab basis</h4>
+  <div class="zakah-step-info">
+    <strong>Value of Nisab (threshold value)</strong>
+    <div>Gold Nisab = 87.48g x (gold price per gram) <span class="zakah-inline-value" id="goldNisabValue">£0.00</span></div>
+    <div>Silver Nisab = 612.35g x (silver price per gram) <span class="zakah-inline-value" id="silverNisabValue">£0.00</span></div>
+    <div>The lower of these two values is the Nisab.</div>
+    <div>If your net assets meet or exceed the Nisab for one lunar year, Zakah is 2.5%.</div>
+    <div>Context:</div>
+    <div>You choose Gold Nisab: If your net assets meet or exceed <span class="zakah-inline-value" id="goldNisabValueAlt">£0.00</span> then you are required to pay your 2.5% Zakah </div>
+    <div>You choose Silver Nisab: If your net assets meet or exceed <span class="zakah-inline-value" id="silverNisabValueAlt">£0.00</span> then you are required to pay your 2.5% Zakah </div>
+  </div>
+  <select id="nisabBasis">
+    <option value="silver">Silver (612.36g)</option>
+    <option value="gold">Gold (87.48g)</option>
+  </select>
+</div>
+      <div class="zakah-step" data-step="3">
+  <h4>Cash in hand</h4>
+  <div class="zakah-step-info">Physical cash you currently hold.</div>
+  <input type="number" step="0.01" id="cash" placeholder="0.00">
+</div>
+      <div class="zakah-step" data-step="4">
+  <h4>Cash in bank</h4>
+  <div class="zakah-step-info">Bank account balances you have access to.</div>
+  <input type="number" step="0.01" id="bank" placeholder="0.00">
+</div>
+<div class="zakah-step" data-step="5">
+  <h4>Gold / Silver value</h4>
+  <div class="zakah-step-info">Current value of your gold and silver holdings.</div>
+  <div class="zakah-step-info">
+    <button type="button" class="zakah-calc-toggle" id="toggleGoldSilverCalc">
+      Want to calculate it now?
+    </button>
+  </div>
+  <div class="zakah-calc-mini" id="goldSilverCalc">
+    <div class="zakah-calc-row">
+      <div class="zakah-calc-field">
+        <label for="goldQty">Gold amount</label>
+        <div class="zakah-calc-input">
+          <input type="number" step="0.01" id="goldQty" placeholder="0.00">
+          <select id="goldUnit">
+            <option value="grams">Grams</option>
+            <option value="ounces">Ounces</option>
+          </select>
+        </div>
+      </div>
+      <div class="zakah-calc-field">
+        <label for="silverQty">Silver amount</label>
+        <div class="zakah-calc-input">
+          <input type="number" step="0.01" id="silverQty" placeholder="0.00">
+          <select id="silverUnit">
+            <option value="grams">Grams</option>
+            <option value="ounces">Ounces</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="zakah-calc-actions">
+      <div class="zakah-calc-total">
+        <span>Total</span>
+        <strong id="goldSilverValueOutput">£0.00</strong>
+      </div>
+      <button type="button" class="btn btn-gold btn-sm" id="applyGoldSilverCalc">Use this</button>
+    </div>
+  </div>
+  <input type="number" step="0.01" id="goldSilver" placeholder="0.00">
+</div>
+<div class="zakah-step" data-step="6">
+  <h4>Investments / Shares</h4>
+  <div class="zakah-step-info">Cash-equivalent value of shares or investments that are zakatable.</div>
+  <input type="number" step="0.01" id="investments" placeholder="0.00">
+</div>
+      <div class="zakah-step" data-step="7">
+  <h4>Business goods</h4>
+  <div class="zakah-step-info">Value of business stock or trade goods for sale.</div>
+  <input type="number" step="0.01" id="business" placeholder="0.00">
+</div>
+      <div class="zakah-step" data-step="8">
+  <h4>Other zakatable assets</h4>
+  <div class="zakah-step-info">Any other assets liable for Zakah (e.g., money owed to you).</div>
+  <input type="number" step="0.01" id="otherAssets" placeholder="0.00">
+</div>
+      <div class="zakah-step" data-step="9">
+  <h4>Liabilities / debts</h4>
+  <div class="zakah-step-info">Short-term debts you owe that can be deducted.</div>
+  <input type="number" step="0.01" id="liabilities" placeholder="0.00">
+</div>
+
+      <div class="zakah-step" data-step="10">
+        <h4>Summary</h4>
+        <div class="zakah-result" id="zakahResult">
+      <div>
+        <p class="zakah-result-label">Nisab threshold</p>
+        <h4 id="nisabValue">£0.00</h4>
+      </div>
+      <div>
+        <p class="zakah-result-label">Net zakatable assets</p>
+        <h4 id="netAssets">£0.00</h4>
+      </div>
+      <div>
+        <p class="zakah-result-label">Zakah due (2.5%)</p>
+        <h4 id="zakahDue">£0.00</h4>
+      </div>
+      <div class="zakah-eligibility" id="zakahEligibility">Enter values to calculate.</div>
+    </div>
+      </div>
+
+      <div class="zakah-actions">
+        <button type="button" class="btn btn-outline-gold" id="prevStep">Back</button>
+        <button type="button" class="btn btn-gold" id="nextStep">Next</button>
+        <button type="reset" class="btn btn-outline-gold">Reset</button>
+      </div>
+    </form>
+
+    <p class="zakah-disclaimer">
+      This calculator is for guidance only. If you are unsure, please consult a scholar.
+    </p>
   </section>
 </main>
 	<!-- InstanceEndEditable --> 
@@ -209,6 +355,170 @@ ga('send', 'pageview');
 <script src="assets/js/jquery-3.4.1.min.js"></script> 
 <script src="assets/js/popper.min.js"></script> 
 <script src="assets/js/bootstrap-4.4.1.js"></script>
+<script>
+  (function() {
+    const goldGrams = 87.48;
+    const silverGrams = 612.36;
+
+    const fields = {
+      goldPrice: document.getElementById('goldPrice'),
+      silverPrice: document.getElementById('silverPrice'),
+      nisabBasis: document.getElementById('nisabBasis'),
+      cash: document.getElementById('cash'),
+      bank: document.getElementById('bank'),
+      goldSilver: document.getElementById('goldSilver'),
+      investments: document.getElementById('investments'),
+      business: document.getElementById('business'),
+      otherAssets: document.getElementById('otherAssets'),
+      liabilities: document.getElementById('liabilities')
+    };
+
+    const nisabValueEl = document.getElementById('nisabValue');
+    const goldNisabValueEl = document.getElementById('goldNisabValue');
+    const silverNisabValueEl = document.getElementById('silverNisabValue');
+    const goldNisabValueAltEl = document.getElementById('goldNisabValueAlt');
+    const silverNisabValueAltEl = document.getElementById('silverNisabValueAlt');
+    const netAssetsEl = document.getElementById('netAssets');
+    const zakahDueEl = document.getElementById('zakahDue');
+    const eligibilityEl = document.getElementById('zakahEligibility');
+    const form = document.getElementById('zakahForm');
+    const steps = Array.from(document.querySelectorAll('.zakah-step'));
+    const progressBar = document.getElementById('zakahProgress');
+    const progressText = document.getElementById('zakahProgressText');
+    const nextBtn = document.getElementById('nextStep');
+    const prevBtn = document.getElementById('prevStep');
+    const toggleGoldSilverCalcBtn = document.getElementById('toggleGoldSilverCalc');
+    const goldSilverCalc = document.getElementById('goldSilverCalc');
+    const goldQtyEl = document.getElementById('goldQty');
+    const silverQtyEl = document.getElementById('silverQty');
+    const goldUnitEl = document.getElementById('goldUnit');
+    const silverUnitEl = document.getElementById('silverUnit');
+    const goldSilverValueOutput = document.getElementById('goldSilverValueOutput');
+    const applyGoldSilverCalcBtn = document.getElementById('applyGoldSilverCalc');
+
+    let currentStep = 0;
+
+    const num = (value) => {
+      const n = parseFloat(value);
+      return Number.isFinite(n) ? n : 0;
+    };
+
+    const formatMoney = (value) => {
+      return new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' }).format(value);
+    };
+
+    const calculate = () => {
+      const goldPrice = num(fields.goldPrice.value);
+      const silverPrice = num(fields.silverPrice.value);
+      const useGold = fields.nisabBasis.value === 'gold';
+      const goldNisab = goldPrice * goldGrams;
+      const silverNisab = silverPrice * silverGrams;
+      const nisab = useGold ? goldNisab : silverNisab;
+
+      const assets =
+        num(fields.cash.value) +
+        num(fields.bank.value) +
+        num(fields.goldSilver.value) +
+        num(fields.investments.value) +
+        num(fields.business.value) +
+        num(fields.otherAssets.value);
+
+      const liabilities = num(fields.liabilities.value);
+      const netAssets = Math.max(assets - liabilities, 0);
+      const eligible = netAssets >= nisab && nisab > 0;
+      const zakahDue = eligible ? netAssets * 0.025 : 0;
+
+      nisabValueEl.textContent = formatMoney(nisab || 0);
+      goldNisabValueEl.textContent = formatMoney(goldNisab || 0);
+      silverNisabValueEl.textContent = formatMoney(silverNisab || 0);
+      goldNisabValueAltEl.textContent = formatMoney(goldNisab || 0);
+      silverNisabValueAltEl.textContent = formatMoney(silverNisab || 0);
+      netAssetsEl.textContent = formatMoney(netAssets);
+      zakahDueEl.textContent = formatMoney(zakahDue);
+      eligibilityEl.textContent = eligible
+        ? 'You are above the Nisab threshold.'
+        : 'You are below the Nisab threshold.';
+    };
+
+    const toGrams = (value, unit) => {
+      return unit === 'ounces' ? value * 31.1035 : value;
+    };
+
+    const calculateGoldSilverValue = () => {
+      const goldPrice = num(fields.goldPrice.value);
+      const silverPrice = num(fields.silverPrice.value);
+      const goldQty = toGrams(num(goldQtyEl.value), goldUnitEl.value);
+      const silverQty = toGrams(num(silverQtyEl.value), silverUnitEl.value);
+      const total = (goldQty * goldPrice) + (silverQty * silverPrice);
+      goldSilverValueOutput.textContent = formatMoney(total || 0);
+      return total;
+    };
+
+    const showStep = (index) => {
+      currentStep = Math.min(Math.max(index, 0), steps.length - 1);
+      steps.forEach((step, i) => {
+        step.classList.toggle('is-active', i === currentStep);
+      });
+      prevBtn.disabled = currentStep === 0;
+      nextBtn.textContent = currentStep === steps.length - 1 ? 'Finish' : 'Next';
+      const percent = ((currentStep + 1) / steps.length) * 100;
+      progressBar.style.width = percent + '%';
+      progressText.textContent = `Step ${currentStep + 1} of ${steps.length}`;
+    };
+
+    const goNext = () => {
+      if (currentStep < steps.length - 1) {
+        showStep(currentStep + 1);
+      }
+    };
+
+    const goPrev = () => {
+      if (currentStep > 0) {
+        showStep(currentStep - 1);
+      }
+    };
+
+    nextBtn.addEventListener('click', () => {
+      calculate();
+      goNext();
+    });
+    prevBtn.addEventListener('click', goPrev);
+
+    toggleGoldSilverCalcBtn.addEventListener('click', () => {
+      goldSilverCalc.classList.toggle('is-open');
+      toggleGoldSilverCalcBtn.classList.toggle('is-open', goldSilverCalc.classList.contains('is-open'));
+    });
+
+    [goldQtyEl, silverQtyEl, goldUnitEl, silverUnitEl, fields.goldPrice, fields.silverPrice].forEach((el) => {
+      el.addEventListener('input', calculateGoldSilverValue);
+      el.addEventListener('change', calculateGoldSilverValue);
+    });
+
+    applyGoldSilverCalcBtn.addEventListener('click', () => {
+      const total = calculateGoldSilverValue();
+      fields.goldSilver.value = total.toFixed(2);
+      calculate();
+    });
+
+    Object.values(fields).forEach((field) => {
+      field.addEventListener('input', calculate);
+      field.addEventListener('change', calculate);
+    });
+    form.addEventListener('reset', () => {
+      setTimeout(() => {
+        nisabValueEl.textContent = formatMoney(0);
+        netAssetsEl.textContent = formatMoney(0);
+        zakahDueEl.textContent = formatMoney(0);
+        eligibilityEl.textContent = 'Enter values to calculate.';
+        goldSilverCalc.classList.remove('is-open');
+        toggleGoldSilverCalcBtn.classList.remove('is-open');
+        goldSilverValueOutput.textContent = formatMoney(0);
+        showStep(0);
+      }, 0);
+    });
+
+    showStep(0);
+  })();
+</script>
 </body>
 <!-- InstanceEnd --></html>
-
